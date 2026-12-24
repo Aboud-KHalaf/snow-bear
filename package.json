@@ -1,0 +1,15 @@
+{
+  "name": "snow-bear",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=dist/app.js",
+    "watch": "npm run build -- --watch"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/readex-pro": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "private": true
+}
